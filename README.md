@@ -1,17 +1,28 @@
 <div align="center">
-  <img src=".github/readme/hero.png" alt="Fly GACA ecosystem: a network of learning, study, support and planning icons above a coastal runway at sunset" width="560">
+<img src=".github/readme/hero.png" alt="Fly GACA ecosystem: a network of learning, study, support and planning icons above a coastal runway at sunset" width="560">
 </div>
 
 ![The Fly GACA Family](.github/readme/banner.png)
-
 
 <a id="the-fly-gaca-family"></a>
 
 # The Fly GACA Family
 
+[![Content gate](https://github.com/FlyGACA/FlyGACA-Family/actions/workflows/qoder-gate.yml/badge.svg)](https://github.com/FlyGACA/FlyGACA-Family/actions/workflows/qoder-gate.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen?logo=dependabot)](https://github.com/FlyGACA/FlyGACA-Family/network/updates)
+
 **Find the right product, codebase and source of truth.**
 
 [FlyGACA](https://flygaca.com) · [Captain Adel](https://captadel.com) · [GitHub](https://github.com/FlyGACA)
+
+<a id="بالعربية"></a>
+
+<div dir="rtl">
+
+فلاي قاكا منظومة تعليمية مستقلة لطلاب الطيران والمدربين، وهي غير تابعة لهيئة الطيران المدني (GACA) وغير مرتبطة بها ولا معتمدة منها، والهيئة هي المصدر الرسمي. يقدم الموقع المراجع والدراسة والأدوات، ويقدم الكابتن عادل الشرح المستند إلى المصادر، ويحتوي مستودع iOS على التطبيقات الأصلية. وثائق التشغيل في Office مخصصة للمصرح لهم. تحقق من حالة الإصدار في مستودع المنتج، ومن النص التنظيمي في المصدر الرسمي.
+
+</div>
 
 The public directory for Fly GACA's aviation learning ecosystem. Start with the product you need, then use its own repository guide for setup, architecture and release status.
 
@@ -20,6 +31,7 @@ The public directory for Fly GACA's aviation learning ecosystem. Start with the 
 > by GACA or the Government of Saudi Arabia. GACA (gaca.gov.sa) is always the authoritative
 > source; both apps cite it and defer to it.
 > Educational use only. Verify current official publications before relying on any aviation information.
+
 ![FlyGACA-Family project overview: capabilities, source locations and verification](.github/readme/overview.svg)
 
 <a id="choose-your-destination"></a>
@@ -35,8 +47,9 @@ The public directory for Fly GACA's aviation learning ecosystem. Start with the 
 - [Hugging Face](#hugging-face)
 - [Direction for 2027](#direction-for-2027)
 - [Processing and rights](#processing-and-rights)
-- [بالعربية](#بالعربية)
 - [Keep this guide healthy](#keep-this-guide-healthy)
+- [Contributing and security](#contributing-and-security)
+- [Licence](#licence)
 
 </details>
 
@@ -50,13 +63,13 @@ Use **Choose your destination** to find the product or team workspace. If an upd
 
 ```mermaid
 flowchart LR
-    Content["Regulatory content"] --> Web["FlyGACA web"]
-    Content --> Apps["iOS apps"]
-    Service["Chat behavior"] --> Adel["Captain Adel"]
-    Policy["Company facts and decisions"] --> Office["Office"]
-    Office --> Contract["Shared family contract"]
-    Contract --> Web
-    Contract --> Adel
+Content["Regulatory content"] --> Web["FlyGACA web"]
+Content --> Apps["iOS apps"]
+Service["Chat behavior"] --> Adel["Captain Adel"]
+Policy["Company facts and decisions"] --> Office["Office"]
+Office --> Contract["Shared family contract"]
+Contract --> Web
+Contract --> Adel
 ```
 
 ## Choose your destination
@@ -89,12 +102,12 @@ Some repositories are private. A link in this directory does not grant access.
 
 ```mermaid
 flowchart TD
-    Official["Official publications"] --> Web["FlyGACA content and web"]
-    Web --> Native["Native study apps"]
-    Web <-. "Shared chat contract" .-> Adel["Captain Adel service"]
-    Office["Office: entity facts and decisions"] --> Contract["Versioned family contract"]
-    Contract --> Web
-    Contract --> Adel
+Official["Official publications"] --> Web["FlyGACA content and web"]
+Web --> Native["Native study apps"]
+Web <-. "Shared chat contract" .-> Adel["Captain Adel service"]
+Office["Office: entity facts and decisions"] --> Contract["Versioned family contract"]
+Contract --> Web
+Contract --> Adel
 ```
 
 <a id="source-of-truth-rules"></a>
@@ -131,17 +144,17 @@ The marks connect to their public surfaces and repositories; Office owns the sha
 
 ```mermaid
 flowchart LR
-    Brand["Falcon mark"] --> WebMark["FlyGACA: original green"]
-    Brand --> AdelMark["Captain Adel: fresh lime"]
-    Brand --> StudyMarks["ELPT, AIP, PPL, CPL, IR, ATPL"]
-    WebMark --> WebSite["flygaca.com"]
-    AdelMark --> AdelSite["captadel.com"]
-    StudyMarks --> IOSRepo["iflygaca/iOS"]
-    WebSite --> WebRepo["iflygaca/FlyGACA"]
-    AdelSite --> AdelRepo["iflygaca/Captain-Adel"]
-    WebRepo --> Contract["Family contract"]
-    AdelRepo --> Contract
-    Contract --> OfficeRepo["iflygaca/Office"]
+Brand["Falcon mark"] --> WebMark["FlyGACA: original green"]
+Brand --> AdelMark["Captain Adel: fresh lime"]
+Brand --> StudyMarks["ELPT, AIP, PPL, CPL, IR, ATPL"]
+WebMark --> WebSite["flygaca.com"]
+AdelMark --> AdelSite["captadel.com"]
+StudyMarks --> IOSRepo["FlyGACA/iOS"]
+WebSite --> WebRepo["FlyGACA/FlyGACA"]
+AdelSite --> AdelRepo["FlyGACA/Captain-Adel"]
+WebRepo --> Contract["Family contract"]
+AdelRepo --> Contract
+Contract --> OfficeRepo["FlyGACA/Office"]
 ```
 
 <a id="hugging-face"></a>
@@ -162,12 +175,6 @@ Make the journey between reference, practice and explanation easier while keepin
 
 Deployments, databases and inference providers can use different regions. Consult each product's configuration and hosting notes; this ecosystem should not be described as Saudi-only. Each repository has its own license. GACAR text retains GACA's rights.
 
-<a id="بالعربية"></a>
-
-## بالعربية
-
-فلاي قاكا منظومة تعليمية مستقلة لطلاب الطيران والمدربين، وهي غير تابعة لهيئة الطيران المدني (GACA) وغير مرتبطة بها ولا معتمدة منها، والهيئة هي المصدر الرسمي. يقدم الموقع المراجع والدراسة والأدوات، ويقدم الكابتن عادل الشرح المستند إلى المصادر، ويحتوي مستودع iOS على التطبيقات الأصلية. وثائق التشغيل في Office مخصصة للمصرح لهم. تحقق من حالة الإصدار في مستودع المنتج، ومن النص التنظيمي في المصدر الرسمي.
-
 ## Keep this guide healthy
 
 Run the dependency-free documentation check from the repository root:
@@ -176,8 +183,19 @@ Run the dependency-free documentation check from the repository root:
 node .github/scripts/check-readmes.mjs
 ```
 
-It checks tracked README links to repository paths and sections on the same page. Review external URLs, screenshots and Mermaid diagrams separately. Update feature claims only when the source and release evidence support them.
+It checks tracked README links to repository paths and sections on the same page. Review external URLs, screenshots and Mermaid diagrams separately. Update feature claims only when the source and release evidence support them. The [content gate workflow](.github/workflows/qoder-gate.yml) runs the same policy checks on every pull request.
 
+[GACAR and Saudi AIP cross-reference](REGULATORY-CROSSWALK.md) — repository topics, official sections, editions and review gaps.
+
+## Contributing and security
+
+One change per pull request, branched from `main` and named after the change; `main` is protected and every change arrives through a pull request. Any regulatory statement cites the exact GACAR part and section, and English and Arabic text are kept consistent. The organization's [CONTRIBUTING.md](https://github.com/FlyGACA/.github/blob/main/CONTRIBUTING.md), [CODE_OF_CONDUCT.md](https://github.com/FlyGACA/.github/blob/main/CODE_OF_CONDUCT.md) and [SUPPORT.md](https://github.com/FlyGACA/.github/blob/main/SUPPORT.md) apply here.
+
+Never open a public issue for a vulnerability: use this repository's **Security** tab or email i@flygaca.com, as described in [SECURITY.md](https://github.com/FlyGACA/.github/blob/main/SECURITY.md).
+
+## Licence
+
+This directory's own text and scripts are released under the [MIT License](LICENSE). The falcon marks in `brand/` are FlyGACA's trademarks and are not covered by that licence; each linked repository carries its own licence.
 
 ---
 
@@ -187,5 +205,3 @@ It checks tracked README links to repository paths and sections on the same page
 <sub>Crafted with excellence in Saudi Arabia</sub>
 
 </div>
-
-[GACAR and Saudi AIP cross-reference](REGULATORY-CROSSWALK.md) — repository topics, official sections, editions and review gaps.
