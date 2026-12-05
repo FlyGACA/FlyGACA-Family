@@ -14,13 +14,13 @@
 
 **Find the right product, codebase and source of truth.**
 
-[FlyGACA](https://flygaca.com) · [Captain Adel](https://captadel.com) · [GitHub](https://github.com/FlyGACA)
+[FlyGACA](https://flygaca.com) · [Captain Adel](https://captadel.com) · [FlightBag](https://flightbag.flygaca.com) · [Gallery](https://gallery.flygaca.com) · [BD3SA](https://bd3sa.com) · [GitHub](https://github.com/FlyGACA)
 
 <a id="بالعربية"></a>
 
 <div dir="rtl">
 
-فلاي قاكا منظومة تعليمية مستقلة لطلاب الطيران والمدربين، وهي غير تابعة لهيئة الطيران المدني (GACA) وغير مرتبطة بها ولا معتمدة منها، والهيئة هي المصدر الرسمي. يقدم الموقع المراجع والدراسة والأدوات، ويقدم الكابتن عادل الشرح المستند إلى المصادر، ويحتوي مستودع iOS على التطبيقات الأصلية. وثائق التشغيل في Office مخصصة للمصرح لهم. تحقق من حالة الإصدار في مستودع المنتج، ومن النص التنظيمي في المصدر الرسمي.
+فلاي قاكا منظومة تعليمية مستقلة لطلاب الطيران والمدربين، وهي غير تابعة لهيئة الطيران المدني (GACA) وغير مرتبطة بها ولا معتمدة منها، والهيئة هي المصدر الرسمي. يقدم الموقع المراجع والدراسة والأدوات، ويقدم الكابتن عادل الشرح المستند إلى المصادر، وتجمع حقيبة الطيار ملفات المذاكرة والدليل والأدوات المرافقة، ويضم معرض فلاي قاكا لوحات مذاكرة وملصقات وخلفيات، وBD3SA استوديو معارض الطيران، ويحتوي مستودع iOS على التطبيقات الأصلية. وثائق التشغيل في Office مخصصة للمصرح لهم. تحقق من حالة الإصدار في مستودع المنتج، ومن النص التنظيمي في المصدر الرسمي.
 
 </div>
 
@@ -78,6 +78,9 @@ Contract --> Adel
 | --- | --- | --- |
 | Student pilots and instructors | [FlyGACA](https://flygaca.com) | Regulatory reference, study and flight tools |
 | Learners with a question | [Captain Adel](https://captadel.com) | Bilingual explanations with source evidence |
+| Student pilots preparing to study | [FlightBag](https://flightbag.flygaca.com) | Study files, handbook and companion tools |
+| Learners who study from pictures | [FlyGACA Gallery](https://gallery.flygaca.com) | Study boards, posters and wallpapers |
+| Visitors to the studio behind the pictures | [BD3SA](https://bd3sa.com) | Aviation gallery studio |
 | Native-app developers | `iOS` (private) | SwiftUI study apps and the separate Captain Adel app |
 | Product developers | `FlyGACA` (private) | Web app, API and content exports |
 | AI-service developers | `Captain-Adel` (private) | Retrieval, grounding, tools and evaluations |
@@ -93,6 +96,9 @@ Some repositories are private. A link in this directory does not grant access.
 | --- | --- | --- | --- | --- |
 | FlyGACA web | [flygaca.com](https://flygaca.com) | `FlyGACA` (private) | @FlyGACA | Regulatory reference, study and flight tools |
 | Captain Adel | [captadel.com](https://captadel.com) | `Captain-Adel` (private) | @FlyGACA | Bilingual explanations with source evidence |
+| FlightBag | [flightbag.flygaca.com](https://flightbag.flygaca.com) | `FlightBag` (private) | @FlyGACA | Study files, handbook and companion tools |
+| FlyGACA Gallery | [gallery.flygaca.com](https://gallery.flygaca.com) | `Gallery` (private) | @FlyGACA | Study boards, posters and wallpapers |
+| BD3SA | [bd3sa.com](https://bd3sa.com) | `bd3sa-site` (private) | @FlyGACA | Aviation gallery studio |
 | Native apps | — | `iOS` (private) | @FlyGACA | SwiftUI study apps and the separate Captain Adel app |
 | Office | — | `Office` (private) | @FlyGACA | Internal strategy, governance and operating documents |
 
