@@ -35,3 +35,11 @@ TikTok, Reels and YouTube → free chapter and twenty questions → email signup
 English: Fly GACA is an independent educational platform, not affiliated with, endorsed by, or operated by GACA or the Government of Saudi Arabia. GACA (gaca.gov.sa) is always the authoritative source.
 
 Arabic: فلاي قاكا منظومة تعليمية مستقلة، غير تابعة لهيئة الطيران المدني (GACA) وغير مرتبطة بها ولا معتمدة منها. هيئة الطيران المدني هي المصدر الرسمي.
+
+---
+
+🇸🇦 صنع في المملكة العربية السعودية
+
+A learning path for individual Saudi students, from first curiosity to the exam, in the spirit of Vision 2030's promise that every citizen can keep learning.
+
+مسار تعلم للطالب السعودي من أول فضول إلى الاختبار، ضمن وعد رؤية 2030 بالتعلم مدى الحياة.
