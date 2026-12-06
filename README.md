@@ -208,6 +208,7 @@ This directory's own text and scripts are released under the [MIT License](LICEN
 <div align="center">
 
 <sub dir="rtl">🇸🇦 صنع في المملكة العربية السعودية</sub><br />
-<sub>Crafted with excellence in Saudi Arabia</sub>
+<sub>Crafted with excellence in Saudi Arabia</sub><br />
+<sub>An independent Saudi educational family, built with the lifelong-learning spirit of Vision 2030</sub>
 
 </div>
