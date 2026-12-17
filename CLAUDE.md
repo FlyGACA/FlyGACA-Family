@@ -2,6 +2,10 @@
 
 Guidance for Claude Code in the `FlyGACA/FlyGACA-Family` repository.
 
+The shared agent rules in `AGENTS.md` are imported here, so Claude Code loads them with this file:
+
+@AGENTS.md
+
 ## What this is
 
 The **public directory** of the Fly GACA ecosystem: `README.md` and `REPOSITORIES.md` point readers to the right
