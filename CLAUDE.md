@@ -2,6 +2,26 @@
 
 Guidance for Claude Code in the `FlyGACA/FlyGACA-Family` repository.
 
+## What this is
+
+The **public directory** of the Fly GACA ecosystem: `README.md` and `REPOSITORIES.md` point readers to the right
+product, repository and source of truth, with supporting pages in `content/` and brand assets in `brand/`. The
+repository is public, so nothing internal, unverified or sensitive belongs here. `AGENTS.md` holds the six content
+policies (disclaimer, GACAR citations, bilingual parity, repository register, links, source freshness): read it
+before editing any Markdown.
+
+## Commands
+
+There is no `package.json`; the checks are dependency-free Node scripts.
+
+| Task | Command |
+| --- | --- |
+| Content gate | `node scripts/gate.mjs` (`--strict` makes warnings fail) |
+| External links | `node scripts/gate.mjs --only links --external` (needs network) |
+| The gate's own tests | `node --test test/*.test.mjs` |
+
+Do not edit the gate or its tests to make a finding disappear. Fix the content, or leave the finding for a human.
+
 ## Git & GitHub workflow (all Wakers and agents)
 
 Enforced by branch protection on main; a brief never overrides these rules.
